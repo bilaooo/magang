@@ -1,0 +1,23 @@
+<?php
+// admin/delete_review.php
+session_start();
+if(!isset($_SESSION['user']) || $_SESSION['user']['role'] != 'admin'){
+    header("Location: ../index.php");
+    exit;
+}
+include('../config.php');
+
+if(isset($_GET['id']) && !empty($_GET['id'])) {
+    $reviewId = $conn->real_escape_string($_GET['id']);
+    $sql = "DELETE FROM reviews WHERE id='$reviewId'";
+    
+    if($conn->query($sql)){
+        header("Location: manage_reviews.php?deleted=success");
+    } else {
+        header("Location: manage_reviews.php?deleted=error&message=" . urlencode($conn->error));
+    }
+} else {
+    header("Location: manage_reviews.php");
+}
+exit;
+?>

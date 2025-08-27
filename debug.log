@@ -1,0 +1,200 @@
+[2025-04-13 17:12:04] Login attempt - Username: urcozee
+[2025-04-13 17:12:04] User found: Array
+(
+    [id] => 4
+    [nama] => urcozee
+    [username] => urcozee
+    [email] => urcozee@gmail.com
+    [role] => admin
+    [alamat] => 
+    [telp] => 
+)
+
+[2025-04-13 17:12:04] Password verification failed for user: urcozee
+[2025-04-13 17:12:05] Login attempt - Username: urcozee
+[2025-04-13 17:12:05] User found: Array
+(
+    [id] => 4
+    [nama] => urcozee
+    [username] => urcozee
+    [email] => urcozee@gmail.com
+    [role] => admin
+    [alamat] => 
+    [telp] => 
+)
+
+[2025-04-13 17:12:05] Password verification failed for user: urcozee
+[2025-04-13 17:12:06] Login attempt - Username: urcozee
+[2025-04-13 17:12:06] User found: Array
+(
+    [id] => 4
+    [nama] => urcozee
+    [username] => urcozee
+    [email] => urcozee@gmail.com
+    [role] => admin
+    [alamat] => 
+    [telp] => 
+)
+
+[2025-04-13 17:12:06] Password verification failed for user: urcozee
+[2025-04-13 17:12:06] Login attempt - Username: urcozee
+[2025-04-13 17:12:06] User found: Array
+(
+    [id] => 4
+    [nama] => urcozee
+    [username] => urcozee
+    [email] => urcozee@gmail.com
+    [role] => admin
+    [alamat] => 
+    [telp] => 
+)
+
+[2025-04-13 17:12:06] Password verification failed for user: urcozee
+[2025-04-13 17:12:06] Login attempt - Username: urcozee
+[2025-04-13 17:12:06] User found: Array
+(
+    [id] => 4
+    [nama] => urcozee
+    [username] => urcozee
+    [email] => urcozee@gmail.com
+    [role] => admin
+    [alamat] => 
+    [telp] => 
+)
+
+[2025-04-13 17:12:06] Password verification failed for user: urcozee
+[2025-04-13 17:12:06] Login attempt - Username: urcozee
+[2025-04-13 17:12:06] User found: Array
+(
+    [id] => 4
+    [nama] => urcozee
+    [username] => urcozee
+    [email] => urcozee@gmail.com
+    [role] => admin
+    [alamat] => 
+    [telp] => 
+)
+
+[2025-04-13 17:12:06] Password verification failed for user: urcozee
+[2025-04-13 17:12:06] Login attempt - Username: urcozee
+[2025-04-13 17:12:06] User found: Array
+(
+    [id] => 4
+    [nama] => urcozee
+    [username] => urcozee
+    [email] => urcozee@gmail.com
+    [role] => admin
+    [alamat] => 
+    [telp] => 
+)
+
+[2025-04-13 17:12:06] Password verification failed for user: urcozee
+[2025-04-13 17:12:07] Login attempt - Username: urcozee
+[2025-04-13 17:12:07] User found: Array
+(
+    [id] => 4
+    [nama] => urcozee
+    [username] => urcozee
+    [email] => urcozee@gmail.com
+    [role] => admin
+    [alamat] => 
+    [telp] => 
+)
+
+[2025-04-13 17:12:07] Password verification failed for user: urcozee
+[2025-04-13 17:12:07] Login attempt - Username: urcozee
+[2025-04-13 17:12:07] User found: Array
+(
+    [id] => 4
+    [nama] => urcozee
+    [username] => urcozee
+    [email] => urcozee@gmail.com
+    [role] => admin
+    [alamat] => 
+    [telp] => 
+)
+
+[2025-04-13 17:12:07] Password verification failed for user: urcozee
+[2025-04-13 17:14:42] Login attempt - Username: testtest@gmail.com
+[2025-04-13 17:14:42] User not found: testtest@gmail.com
+[2025-04-13 17:15:11] Login attempt - Username: testest@gmail.com
+[2025-04-13 17:15:11] User found: Array
+(
+    [id] => 5
+    [nama] => testing
+    [username] => testest
+    [email] => testest@gmail.com
+    [role] => user
+    [alamat] => 
+    [telp] => 
+)
+
+[2025-04-13 17:15:11] Password verification failed for user: testest
+[2025-04-13 17:15:29] Login attempt - Username: testest@gmail.com
+[2025-04-13 17:15:29] User found: Array
+(
+    [id] => 5
+    [nama] => testing
+    [username] => testest
+    [email] => testest@gmail.com
+    [role] => user
+    [alamat] => 
+    [telp] => 
+)
+
+[2025-04-13 17:15:29] Password verification failed for user: testest
+[2025-04-13 17:28:27] Login attempt - Username: urcozee
+[2025-04-13 17:28:27] User found: Array
+(
+    [id] => 4
+    [nama] => urcozee
+    [username] => urcozee
+    [email] => urcozee@gmail.com
+    [role] => admin
+    [alamat] => 
+    [telp] => 
+)
+
+[2025-04-13 17:28:28] Password verification failed for user: urcozee
+[2025-04-25 18:08:31] Login attempt - Username: admin@example.com
+[2025-04-25 18:08:31] User found: Array
+(
+    [id] => 6
+    [nama] => Admin Name
+    [username] => adminusername
+    [email] => admin@example.com
+    [role] => admin
+    [alamat] => Alamat Admin
+    [telp] => 08123456789
+)
+
+[2025-04-25 18:08:31] Password verification failed for user: adminusername
+[2025-04-25 18:08:39] Login attempt - Username: admin@example.com
+[2025-04-25 18:08:39] User found: Array
+(
+    [id] => 6
+    [nama] => Admin Name
+    [username] => adminusername
+    [email] => admin@example.com
+    [role] => admin
+    [alamat] => Alamat Admin
+    [telp] => 08123456789
+)
+
+[2025-04-25 18:08:39] Password verification failed for user: adminusername
+[2025-04-25 18:12:27] Login attempt - Username: admin@example.com
+[2025-04-25 18:12:27] User found: Array
+(
+    [id] => 6
+    [nama] => Admin Name
+    [username] => adminusername
+    [email] => admin@example.com
+    [role] => admin
+    [alamat] => Alamat Admin
+    [telp] => 08123456789
+)
+
+[2025-04-25 18:12:27] Password Input: admin123
+[2025-04-25 18:12:27] Password Hash DB: $2y$10$encryptedpasswordhere
+[2025-04-25 18:12:27] Password verify result: false
+[2025-04-25 18:12:27] Password verification failed for user: adminusername
